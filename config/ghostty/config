@@ -1,0 +1,7 @@
+theme = Doom One
+keybind = alt+h=goto_split:left
+keybind = alt+l=goto_split:right
+keybind = alt+j=goto_split:bottom
+keybind = alt+k=goto_split:top
+shell-integration-features = ssh-env
+scrollback-limit = 104857600

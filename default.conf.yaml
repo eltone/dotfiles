@@ -14,6 +14,35 @@
         path: Vundle.vim
     ~/.vimrc: vimrc
     ~/.config/doom: config/doom
+    ~/.zshenv:
+        path: zshenv
+        force: true
+    ~/.zprofile:
+        path: zprofile
+        force: true
+    ~/.vimrc.keymap:
+        path: vimrc.keymap
+        force: true
+    ~/.config/ghostty:
+        path: config/ghostty
+        create: true
+        force: true
+    ~/.config/nvim:
+        path: config/nvim
+        create: true
+        force: true
+    ~/.config/lazygit:
+        path: config/lazygit
+        create: true
+        force: true
+    ~/.config/btop/btop.conf:
+        path: config/btop/btop.conf
+        create: true
+        force: true
+    ~/.config/git:
+        path: config/git
+        create: true
+        force: true
 - shell:
   - [./fzf/install]
   #- [vim +PluginInstall +qall]

@@ -1,0 +1,7 @@
+git:
+  diffRenderers:
+    - command: delta --{{colorScheme}} --paging=never
+  mainBranches:
+    - main
+    - master
+    - develop

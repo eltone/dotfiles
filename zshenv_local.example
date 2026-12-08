@@ -1,0 +1,5 @@
+export PATH="$PATH:$HOME/.local/bin"
+export BAT_CONFIG_PATH="$HOME/.config/bat/config"
+export LESS=-Rj5
+export DOTNET_ROOT="$HOME/.dotnet"
+export XDG_CONFIG_HOME="$HOME/.config"

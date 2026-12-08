@@ -1,2 +1,2 @@
-export PATH="$HOME/.emacs.d/bin:$PATH"
-
+. "$HOME/.cargo/env"
+EDITOR=nvim
