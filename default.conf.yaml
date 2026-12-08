@@ -35,6 +35,10 @@
         path: config/lazygit
         create: true
         force: true
+    ~/.config/herdr/config.toml:
+        path: config/herdr/config.toml
+        create: true
+        force: true
     ~/.config/btop/btop.conf:
         path: config/btop/btop.conf
         create: true
