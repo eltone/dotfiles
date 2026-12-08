@@ -50,7 +50,8 @@
         '(("w" "Work Todo" entry (file+headline "~/org/work/work.org" "Inbox")
            "* TODO %?\n  %i\n")))
   (setq org-log-into-drawer "LOGBOOK")
-  (setq org-journal-file-type 'weekly)
+  (setq org-journal-file-type 'weekly
+        org-journal-file-format "%Y%m%d.org")
   (set-company-backend! 'org-mode nil))
 
 (after! org-tree-slide
@@ -88,5 +89,17 @@
                          (directory-file-name
                           (file-name-directory buffer-file-name))
                          (projectile-project-root))))
+
+(defun json-to-single-line (beg end)
+  "Collapse prettified json in region between BEG and END to a single line"
+  (interactive "r")
+  (if (use-region-p)
+      (save-excursion
+        (save-restriction
+          (narrow-to-region beg end)
+          (goto-char (point-min))
+          (while (re-search-forward "[[:space:]\n]+" nil t)
+            (replace-match " "))))
+    (print "This function operates on a region")))
 
 (load! "local.el" doom-user-dir t)

@@ -1,3 +1,5 @@
+if [ ! -z "$INTELLIJ_ENVIRONMENT_READER" ]; then return; fi
+
 ZGEN_RESET_ON_CHANGE=(${HOME}/.zshrc)
 
 source "${HOME}/.zgenom/zgen.zsh"
@@ -52,3 +54,14 @@ alias k=kubectl
 [ -f ~/.zshenv_local ] && source ~/.zshenv_local
 eval "$(zoxide init zsh)"
 
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/anhobbs/.docker/completions $fpath)
+autoload -Uz compinit
+compinit
+# End of Docker CLI completions
+
+eval "$(direnv hook zsh)"
+export LIBRARY_PATH="/opt/homebrew/lib/gcc/current/gcc/aarch64-apple-darwin25/16:$LIBRARY_PATH"
+
+# Unity CLI
+. "/Users/anhobbs/.unity/env"
